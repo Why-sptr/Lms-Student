@@ -53,6 +53,16 @@ return [
             'provider' => 'users',
             'hash' => false,
         ],
+        'teacher-api' => [
+            'driver' => 'passport',
+            'provider' => 'teachers',
+            'hash' => false,
+        ],
+        'admin-api' => [
+            'driver' => 'passport',
+            'provider' => 'admins',
+            'hash' => false,
+        ],
     ],
 
     /*
